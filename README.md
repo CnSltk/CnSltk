@@ -1,4 +1,4 @@
-# Hi, I'm Can 👋
+# Hi, I'm Can 
 
 Computer Science student at **PJATK** in Warsaw (graduating Feb 2027), focused on **bioinformatics, machine learning, data and backend development**.
 
